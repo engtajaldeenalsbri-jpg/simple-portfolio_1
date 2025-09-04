@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protfolio Website</title>
+    <!-- font Awsome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <!-- css -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="#" class="logo"><span>Taj</span>Code</a>
+            <ul class="links">
+                <li class="active"><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Skills</a></li>
+                <li><a href="#">Projects</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+            <div class="social-links">
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            </div>
+            <i id="btnMenu" class="fa-solid fa-bars"></i>
+        </nav>
+
+    </header>
+    <div class="hero-sec">
+        <div class="contanier">
+            <div class="div-text">
+                <h1>Taj Aldeen Alsbri</h1>
+                <span>Web Designer</span>
+                <p>Welcome to my personal website! I am a passionate Computer Science student with a strong foundation
+                    in programming</p>
+
+                <a href="#" class="btn">My Works</a>
+            </div>
+            <div class="div-img">
+                <img src="./images/20250123_054349.png" alt="">
+            </div>
+        </div>
+    </div>
+    <script>
+        let btnMenu = document.getElementById("btnMenu");
+        let navLinks = document.querySelector(".links");
+        btnMenu.onclick = function () {
+            btnMenu.classList.toggle("fa-times")
+            navLinks.classList.toggle("active")
+        }
+    </script>
+</body>
+
+</html>
